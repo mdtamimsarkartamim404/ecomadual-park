@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amaxon</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+  <!-- Top Header -->
+<div class="container-fluid bg-secondary text-white py-2">
+  <div class="container d-flex flex-wrap justify-content-between">
+    <div>
+      <span class="me-3">📧 info@mail.com</span>
+      <span>📞 +8801 234 567 890</span>
+    </div>
+    <div>
+      <a href="wishlist.html" class="text-white text-decoration-none me-3">Wishlist</a>
+      <a href="login.html" class="text-white text-decoration-none me-3">Login</a>
+      <a href="signup.html" class="text-white text-decoration-none">Register</a>
+    </div>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">E-Shop</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+        <li class="nav-item"><a class="nav-link" href="signup.html">Signup</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart 🛒</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= BREADCRUMB ================= -->
+<div class="bg-light py-3">
+    <div class="container">
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="index.html" class="text-decoration-none">
+                        Home
+                    </a>
+                </li>
+
+                <li class="breadcrumb-item active">
+                    Shopping Cart
+                </li>
+            </ol>
+        </nav>
+
+    </div>
+</div>
+
+
+<!-- ================= CART SECTION ================= -->
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- ================= CART PRODUCT LIST ================= -->
+            <div class="col-lg-8">
+
+                <div class="card shadow-sm border-0">
+
+                    <div class="card-header bg-white py-3">
+                        <h4 class="mb-0">
+                            <i class="bi bi-cart3 me-2"></i>
+                            Shopping Cart
+                        </h4>
+                    </div>
+
+                    <div class="card-body">
+
+                        <!-- PRODUCT 1 -->
+                        <div class="row align-items-center border-bottom py-3">
+
+                            <div class="col-3 col-md-2">
+                                <img src="https://via.placeholder.com/100"
+                                     class="img-fluid rounded"
+                                     alt="Product">
+                            </div>
+
+                            <div class="col-9 col-md-4">
+
+                                <h6 class="mb-1">
+                                    Wireless Headphone
+                                </h6>
+
+                                <small class="text-muted">
+                                    Electronics
+                                </small>
+
+                                <p class="fw-bold mb-0 mt-1">
+                                    $50.00
+                                </p>
+
+                            </div>
+
+                            <div class="col-6 col-md-3 mt-3 mt-md-0">
+
+                                <div class="input-group input-group-sm">
+
+                                    <button class="btn btn-outline-secondary">
+                                        −
+                                    </button>
+
+                                    <input type="text"
+                                           class="form-control text-center"
+                                           value="1">
+
+                                    <button class="btn btn-outline-secondary">
+                                        +
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3 text-end mt-3 mt-md-0">
+
+                                <strong>
+                                    $50.00
+                                </strong>
+
+                                <button class="btn btn-sm btn-outline-danger ms-2">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRODUCT 2 -->
+                        <div class="row align-items-center border-bottom py-3">
+
+                            <div class="col-3 col-md-2">
+
+                                <img src="https://via.placeholder.com/100"
+                                     class="img-fluid rounded"
+                                     alt="Product">
+
+                            </div>
+
+                            <div class="col-9 col-md-4">
+
+                                <h6 class="mb-1">
+                                    Smart Watch
+                                </h6>
+
+                                <small class="text-muted">
+                                    Accessories
+                                </small>
+
+                                <p class="fw-bold mb-0 mt-1">
+                                    $80.00
+                                </p>
+
+                            </div>
+
+                            <div class="col-6 col-md-3 mt-3 mt-md-0">
+
+                                <div class="input-group input-group-sm">
+
+                                    <button class="btn btn-outline-secondary">
+                                        −
+                                    </button>
+
+                                    <input type="text"
+                                           class="form-control text-center"
+                                           value="1">
+
+                                    <button class="btn btn-outline-secondary">
+                                        +
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3 text-end mt-3 mt-md-0">
+
+                                <strong>
+                                    $80.00
+                                </strong>
+
+                                <button class="btn btn-sm btn-outline-danger ms-2">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRODUCT 3 -->
+                        <div class="row align-items-center py-3">
+
+                            <div class="col-3 col-md-2">
+
+                                <img src="https://via.placeholder.com/100"
+                                     class="img-fluid rounded"
+                                     alt="Product">
+
+                            </div>
+
+                            <div class="col-9 col-md-4">
+
+                                <h6 class="mb-1">
+                                    Running Shoes
+                                </h6>
+
+                                <small class="text-muted">
+                                    Fashion
+                                </small>
+
+                                <p class="fw-bold mb-0 mt-1">
+                                    $60.00
+                                </p>
+
+                            </div>
+
+                            <div class="col-6 col-md-3 mt-3 mt-md-0">
+
+                                <div class="input-group input-group-sm">
+
+                                    <button class="btn btn-outline-secondary">
+                                        −
+                                    </button>
+
+                                    <input type="text"
+                                           class="form-control text-center"
+                                           value="1">
+
+                                    <button class="btn btn-outline-secondary">
+                                        +
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3 text-end mt-3 mt-md-0">
+
+                                <strong>
+                                    $60.00
+                                </strong>
+
+                                <button class="btn btn-sm btn-outline-danger ms-2">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CART BUTTONS -->
+                    <div class="card-footer bg-white">
+
+                        <div class="d-flex flex-column flex-sm-row justify-content-between gap-2">
+
+                            <a href="product.html"
+                               class="btn btn-outline-secondary">
+                                <i class="bi bi-arrow-left"></i>
+                                Continue Shopping
+                            </a>
+
+                            <button class="btn btn-outline-primary">
+                                <i class="bi bi-arrow-repeat"></i>
+                                Update Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= CART SUMMARY ================= -->
+            <div class="col-lg-4">
+
+                <!-- COUPON -->
+                <div class="card shadow-sm border-0 mb-4">
+
+                    <div class="card-header bg-white">
+                        <h5 class="mb-0">
+                            <i class="bi bi-ticket-perforated me-2"></i>
+                            Coupon Code
+                        </h5>
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="input-group">
+
+                            <input type="text"
+                                   class="form-control"
+                                   placeholder="Enter coupon code">
+
+                            <button class="btn btn-dark">
+                                Apply
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TOTAL SUMMARY -->
+                <div class="card shadow-sm border-0">
+
+                    <div class="card-header bg-dark text-white">
+                        <h5 class="mb-0">
+                            Cart Summary
+                        </h5>
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="d-flex justify-content-between mb-3">
+                            <span>Subtotal</span>
+                            <strong>$190.00</strong>
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-3">
+                            <span>Shipping</span>
+                            <strong>$10.00</strong>
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-3">
+                            <span>Discount</span>
+                            <strong class="text-success">
+                                -$10.00
+                            </strong>
+                        </div>
+
+                        <hr>
+
+                        <div class="d-flex justify-content-between fs-5 mb-4">
+
+                            <strong>Total</strong>
+
+                            <strong>
+                                $190.00
+                            </strong>
+
+                        </div>
+
+                        <button class="btn btn-primary w-100 py-2">
+                            <i class="bi bi-credit-card me-2"></i>
+                            Proceed to Checkout
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Big Footer -->
+<footer class="bg-dark text-white pt-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-12 col-md-4">
+        <h4>E-Shop</h4>
+        <p>Best products at the best price.</p>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <h5>Quick Links</h5>
+        <a href="index.html" class="d-block text-white text-decoration-none">Home</a>
+        <a href="product.html" class="d-block text-white text-decoration-none">Products</a>
+        <a href="cart.html" class="d-block text-white text-decoration-none">Cart</a>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <h5>Contact</h5>
+        <p>📧 info@mail.com</p>
+        <p>📞 +8801 234 567 890</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="bg-black text-center py-3 mt-4">
+    © 2026 E-Shop. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+
+
+        <link rel="stylesheet" href="script.js">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="js/bootstrap.bundle.min.js">
+</body>
+</html>
